@@ -1,3 +1,8 @@
+body{
+    margin: 0px;
+    background-color: rgb(0, 0, 27);
+}
+
 .App {
   text-align: center;
 }
@@ -35,4 +40,11 @@
   to {
     transform: rotate(360deg);
   }
+}
+
+.container {
+    background-color: #000034;
+    color: white;
+    float: left;
+    width: 100%;
 }
